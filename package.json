@@ -1,0 +1,344 @@
+{
+  "name": "react-native-snippet-shortcut",
+  "displayName": "React Native Snippet Shortcut",
+  "description": "Quick access to 33 common React Native code snippets from the right-click context menu. Speed up your React Native development with components, hooks, navigation, storage, and more!",
+  "version": "0.0.1",
+  "publisher": "colton",
+  "author": {
+    "name": "Colton"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/colton81/react-native-snippet-shortcut"
+  },
+  "bugs": {
+    "url": "https://github.com/colton81/react-native-snippet-shortcut/issues"
+  },
+  "homepage": "https://github.com/colton81/react-native-snippet-shortcut#readme",
+  "keywords": [
+    "react-native",
+    "snippets",
+    "react",
+    "typescript",
+    "javascript",
+    "code-snippets",
+    "productivity",
+    "hooks",
+    "components",
+    "rn"
+  ],
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Snippets",
+    "Programming Languages"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "react-native-snippet-shortcut.insertFunctionalComponent",
+        "title": "Insert Functional Component"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertUseState",
+        "title": "Insert useState Hook"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertUseEffect",
+        "title": "Insert useEffect Hook"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertUseRef",
+        "title": "Insert useRef Hook"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertUseCallback",
+        "title": "Insert useCallback Hook"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertUseMemo",
+        "title": "Insert useMemo Hook"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertUseContext",
+        "title": "Insert useContext Hook"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertCustomHook",
+        "title": "Insert Custom Hook"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertStyleSheet",
+        "title": "Insert StyleSheet"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertView",
+        "title": "Insert View"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertText",
+        "title": "Insert Text"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertFlatList",
+        "title": "Insert FlatList"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertSectionList",
+        "title": "Insert SectionList"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertScrollView",
+        "title": "Insert ScrollView"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertTouchableOpacity",
+        "title": "Insert TouchableOpacity"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertTouchableHighlight",
+        "title": "Insert TouchableHighlight"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertPressable",
+        "title": "Insert Pressable"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertTextInput",
+        "title": "Insert TextInput"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertImage",
+        "title": "Insert Image"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertModal",
+        "title": "Insert Modal"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertActivityIndicator",
+        "title": "Insert ActivityIndicator"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertSwitch",
+        "title": "Insert Switch"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertSafeAreaView",
+        "title": "Insert SafeAreaView"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertKeyboardAvoidingView",
+        "title": "Insert KeyboardAvoidingView"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertNavigationSetup",
+        "title": "Insert Navigation Setup"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertAsyncStorageGet",
+        "title": "Insert AsyncStorage Get"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertAsyncStorageSet",
+        "title": "Insert AsyncStorage Set"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertFetchAPI",
+        "title": "Insert Fetch API"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertAnimatedValue",
+        "title": "Insert Animated Value"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertAlertDialog",
+        "title": "Insert Alert Dialog"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertDimensions",
+        "title": "Insert Dimensions"
+      },
+      {
+        "command": "react-native-snippet-shortcut.insertPlatform",
+        "title": "Insert Platform Check"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "submenu": "react-native-snippet-shortcut.snippets",
+          "group": "navigation",
+          "when": "editorLangId == javascript || editorLangId == javascriptreact || editorLangId == typescript || editorLangId == typescriptreact"
+        }
+      ],
+      "react-native-snippet-shortcut.snippets": [
+        {
+          "command": "react-native-snippet-shortcut.insertFunctionalComponent",
+          "group": "1_templates@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertUseState",
+          "group": "2_hooks@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertUseEffect",
+          "group": "2_hooks@2"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertUseRef",
+          "group": "2_hooks@3"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertUseCallback",
+          "group": "2_hooks@4"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertUseMemo",
+          "group": "2_hooks@5"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertUseContext",
+          "group": "2_hooks@6"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertCustomHook",
+          "group": "2_hooks@7"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertStyleSheet",
+          "group": "3_styles@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertView",
+          "group": "4_basic@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertText",
+          "group": "4_basic@2"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertImage",
+          "group": "4_basic@3"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertScrollView",
+          "group": "5_containers@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertSafeAreaView",
+          "group": "5_containers@2"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertKeyboardAvoidingView",
+          "group": "5_containers@3"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertModal",
+          "group": "5_containers@4"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertFlatList",
+          "group": "6_lists@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertSectionList",
+          "group": "6_lists@2"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertTouchableOpacity",
+          "group": "7_touchables@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertTouchableHighlight",
+          "group": "7_touchables@2"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertPressable",
+          "group": "7_touchables@3"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertTextInput",
+          "group": "8_inputs@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertSwitch",
+          "group": "8_inputs@2"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertActivityIndicator",
+          "group": "9_feedback@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertAlertDialog",
+          "group": "9_feedback@2"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertNavigationSetup",
+          "group": "a_navigation@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertAsyncStorageGet",
+          "group": "b_storage@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertAsyncStorageSet",
+          "group": "b_storage@2"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertFetchAPI",
+          "group": "c_api@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertAnimatedValue",
+          "group": "d_animation@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertDimensions",
+          "group": "e_utils@1"
+        },
+        {
+          "command": "react-native-snippet-shortcut.insertPlatform",
+          "group": "e_utils@2"
+        }
+      ]
+    },
+    "submenus": [
+      {
+        "id": "react-native-snippet-shortcut.snippets",
+        "label": "React Native Snippets"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "yarn run package",
+    "compile": "yarn run check-types && yarn run lint && node esbuild.js",
+    "watch": "npm-run-all -p watch:*",
+    "watch:esbuild": "node esbuild.js --watch",
+    "watch:tsc": "tsc --noEmit --watch --project tsconfig.json",
+    "package": "yarn run check-types && yarn run lint && node esbuild.js --production",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "yarn run compile-tests && yarn run compile && yarn run lint",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.105.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@typescript-eslint/eslint-plugin": "^8.45.0",
+    "@typescript-eslint/parser": "^8.45.0",
+    "eslint": "^9.36.0",
+    "esbuild": "^0.25.10",
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
